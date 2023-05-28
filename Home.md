@@ -1,6 +1,6 @@
 # BakedEnv Developer Wiki
 
-This wiki serves to document the usage and implementation of BakedEnv for developers. That is, those who use the BakedEnv library in their projects.
+This wiki serves to document the usage and implementation of BakedEnv for developers. That is, those who use the BakedEnv library in their projects. For general user documentation, see [here](https://zagas-organization.gitbook.io/bakedenv).
 
 ## Quick Links
 
